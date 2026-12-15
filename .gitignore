@@ -1,0 +1,20 @@
+# Node / React
+node_modules/
+dist/
+.vite/
+*.local
+
+# .NET / C#
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
